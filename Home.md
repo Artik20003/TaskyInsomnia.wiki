@@ -22,6 +22,7 @@ Paste "insomnia-plugin-customtimestamp" and click Install Plugin
 3. Import tasky Collection from GitGub
 
 Insomnia -> create -> Git Clone
+
 <img width="641" alt="image" src="https://user-images.githubusercontent.com/3274407/197051318-0a3efd4f-c9c1-4b1f-a9fc-5bfa53359e69.png">
 
 Paste https://github.com/Artik20003/TaskyInsomnia/
