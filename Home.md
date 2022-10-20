@@ -25,8 +25,9 @@ Insomnia -> create -> Git Clone
 
 <img width="641" alt="image" src="https://user-images.githubusercontent.com/3274407/197051318-0a3efd4f-c9c1-4b1f-a9fc-5bfa53359e69.png">
 
-Paste https://github.com/Artik20003/TaskyInsomnia/
-<img width="785" alt="image" src="https://user-images.githubusercontent.com/3274407/197051431-96704306-ee5c-443c-a722-9ffdfdb529d3.png">
+Paste https://github.com/Artik20003/TaskyInsomnia.git and click Sync
+<img width="791" alt="image" src="https://user-images.githubusercontent.com/3274407/197068768-02644bfa-48ee-4b3a-9f6c-37ee0c54a65b.png">
+
 
 
 
